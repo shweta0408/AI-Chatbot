@@ -88,13 +88,7 @@ This app can be deployed easily using:
 * Streamlit Cloud
 * Render
 
----
 
-## 📸 Demo
-
-(Add screenshots or deployment link here)
-
----
 
 ## 💡 Future Improvements
 
